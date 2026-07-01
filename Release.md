@@ -1,28 +1,33 @@
-# Release 5.2.0 — C64 Ultimate pair + 17 bootstrap platforms
+# Release 5.3.1 — Programmerland · own GitHub
 
-Tag: `v5.2.0` · `distro_version: 5.2.0` · `g16` @ `16.2.0`  
-Pairs with: **[AmmoOS 2.0 Stack](https://github.com/ZacharyGeurts/AmmoOS)** · **[C64 Ultimate](https://commodore.net/computer/)**
+Tag: `v5.3.1` · `distro_version: 5.3.1` · `g16` @ `16.2.0`
 
-## Shipped in 5.2.0
+## Shipped in 5.3.1
 
-- **C64 Ultimate hardware pair** — `pair-c64-ultimate` · g16 stays on host · [C64 wiki](C64)
-- **17 bootstrap platforms** — Linux, Android, Darwin, iOS, Windows, bare-ELF, RISC-V
-- **AmmoLang ship** — `grok16_ship.aml` adaptive timing
-- **GPY-16 built-in** — `pythong` → `Grok16/bin/gpy-16`
+| Area | Detail |
+|------|--------|
+| GitHub | Full source tarball + platforms JSON — **Grok16 is its own repo** |
+| Hostess7 pair | Plain `tar.gz`/`zip` stacks; `grok16-github-pair.json`; no H7e |
+| AmmoCode Pages | [zacharygeurts.github.io/AmmoCode](https://zacharygeurts.github.io/AmmoCode/) — programmer manual |
+| Wiki | [Programmerland](Programmerland) theme |
+| Languages | **79** in `grok16-languages.json` — unchanged |
 
-**Not shipped:** g16 on classic MOS 6510 / breadbin C64.
-
-## Carried from 5.1.0
-
-- Stack fabric G1–G15, MCP stdio, truth gate, ZNetwork wire profile
-- belt_2_0, field_physics, AmmoOS integrate hooks
-
-## Validation gates
+## Boot (Hostess7 / NewLatest)
 
 ```bash
-./scripts/grok16-toolchain.sh verify
-./scripts/grok16-test-gate.sh smoke
-./scripts/grok16-launch-verify.sh
+./hostess7-boot
+# Common runtime bundled; 10s Y/N clones full Grok16 from GitHub
 ```
 
-Full notes: `RELEASE-5.2.0.md` in repo.
+```bash
+git clone https://github.com/ZacharyGeurts/Grok16.git
+# → SG/Grok16 — full forge + 79 langs
+```
+
+## Assets
+
+- `grok16-5.3.1-src.tar.gz`
+- `grok16-5.3.1-platforms.json`
+- `grok16-5.3.1-PLATFORMS.md`
+
+Full notes: `RELEASE-5.3.1.md` in repo.
